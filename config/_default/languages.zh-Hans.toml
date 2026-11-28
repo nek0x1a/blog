@@ -1,0 +1,5 @@
+locale = "zh-Hans"
+label = "简体中文"
+hasCJKLanguage = true
+direction = "ltr"
+weight = 1

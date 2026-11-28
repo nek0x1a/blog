@@ -1,0 +1,94 @@
+default_theme = "auto"
+date_format = "2006-01-02"
+copyright = "nek0x1a"
+mainSections = ["posts"]
+keywords = ["科技", "生活", "博客"]
+images = ["favicon.svg"]
+
+author_archive = false
+[taxonomies]
+author = false
+
+[author]
+name = "猫"
+avatar = "/avatar.svg"
+[social]
+GitHub = "https://github.com/nek0x1a"
+Email = "neko@eroneko.eu.org"
+RSS = true
+
+[home.profile]
+enable = true
+only_first_page = false
+title = "猫的笔记本"
+contribution = false
+fullscreen = false
+
+[home.posts]
+paginate = 10
+
+[pangu]
+enable = true
+
+[related]
+enable = true
+
+[mermaid]
+wrapper = false
+
+[math]
+enable = true
+
+[post_link]
+edit = false
+editor = ""
+
+[share]
+enable = false
+
+[git_info]
+repo = "https://github.com/nek0x1a/blog"
+
+[header]
+blur = true
+[header.title]
+logo = "/favicon.svg"
+
+[breadcrumb]
+enable = true
+sticky = false
+
+[navigation]
+reverse = true
+
+[footer]
+since = "2015"
+[footer.powered]
+enable = false
+[footer.site_time]
+enable = true
+animate = true
+icon = "fa-solid fa-heart"
+pre = "喵"
+value = "2015-07-30T00:00:00+08:00"
+
+[archives]
+date_format = "2006-01-02"
+[archives.feed]
+full_text = true
+
+[section]
+date_format = "2006-01-02"
+[section.feed]
+full_text = true
+
+[list]
+date_format = "2006-01-02"
+[list.feed]
+full_text = true
+
+[contribution]
+first_day_of_week = "monday"
+
+[cookieconsent]
+enable = false

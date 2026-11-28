@@ -1,0 +1,33 @@
+[[main]]
+identifier = "archives"
+name = "归档"
+url = "archives/"
+params.icon = "fa-solid fa-archive"
+weight = 10
+
+# [[main]]
+# identifier = "posts"
+# name = "文章"
+# pageRef = "posts"
+# params.icon = "fa-solid fa-archive"
+# weight = 10
+
+[[main]]
+identifier = "categories"
+name = "分类"
+pageRef = "categories"
+params.icon = "fa-solid fa-folder-tree"
+weight = 20
+
+[[main]]
+identifier = "tags"
+name = "标签"
+pageRef = "tags"
+params.icon = "fa-solid fa-tags"
+weight = 30
+
+[[main]]
+identifier = "search"
+weight = 99
+[main.params]
+action = "search"
