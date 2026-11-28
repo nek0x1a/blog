@@ -4,3 +4,4 @@ baseURL = 'https://eroneko.eu.org/'
 defaultContentLanguage = 'zh-Hans'
 theme = 'FixIt'
 _merge = 'shallow'
+enableEmoji = true

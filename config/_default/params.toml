@@ -4,6 +4,8 @@ copyright = "nek0x1a"
 mainSections = ["posts"]
 keywords = ["科技", "生活", "博客"]
 images = ["favicon.svg"]
+lightgallery = true
+ruby = false
 
 author_archive = false
 [taxonomies]
@@ -35,13 +37,17 @@ enable = true
 
 [mermaid]
 wrapper = false
+look = "classic"
 
 [math]
-enable = true
+enable = false
 
 [post_link]
 edit = false
 editor = ""
+markdown = false
+report = true
+source = true
 
 [share]
 enable = false
